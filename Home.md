@@ -1,4 +1,5 @@
-# **PLEASE NOTE** - The documentation is currently out of date. Updated version is coming soon.
+# **PLEASE NOTE** 
+This documentation is out of date. Updated version is coming soon.
 
 
 # Welcome to the UE4 OceanProject wiki!
