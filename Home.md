@@ -1,3 +1,6 @@
+# **PLEASE NOTE** - The documentation is currently out of date. Updated version is coming soon.
+
+
 # Welcome to the UE4 OceanProject wiki!
 This project aims to simulate an ocean in UE4 with as much realism as possible, and a custom SkyDome with weather effects. Some of the current features include:
 * Gerstner Waves generated using the displacement calculations found in GPU Gems from Nvidia.
