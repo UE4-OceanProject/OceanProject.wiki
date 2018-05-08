@@ -1,3 +1,7 @@
+# **PLEASE NOTE** 
+This documentation is out of date. Updated version is coming soon.
+
+
 # How to add to your project
 
 In this guide I will show you how you can add the OceanProject plugin (and content) to your own project in a few simple steps.  
